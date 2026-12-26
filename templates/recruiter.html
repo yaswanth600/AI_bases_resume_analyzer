@@ -1,0 +1,17 @@
+{% extends "base.html" %}{% block content %}
+<div class="card"><h1>Recruiter: Resume Screening</h1>
+{% for e in errors %}<div class="error">{{ e }}</div>{% endfor %}
+<form method="post" enctype="multipart/form-data"><label>Job description</label>
+<textarea name="jd" placeholder="e.g. Data Analyst, 2 years experience. Skills: SQL, Python, Power BI, Excel">{{ form_jd }}</textarea>
+<label>Upload resumes (select several: PDF, DOCX or TXT)</label><input type="file" name="resumes" accept=".pdf,.docx,.txt" multiple required>
+<button type="submit">Screen candidates</button></form></div>
+{% if ranked %}
+<div class="card">Required skills found in the job description: {% for s in jd.skills %}<span class="chip ok">{{ s }}</span>{% endfor %}
+<span class="muted"> · minimum experience: {{ jd.min_exp }} yrs</span></div>
+{% for c in ranked %}<div class="card row"><div class="rank">#{{ loop.index }}</div><div style="flex:1">
+<b>{{ c.name }}</b> <span class="muted">· {{ c.file }} · {{ c.experience }} yrs · {{ c.education|join(', ') }}</span>
+<div class="bar"><i style="width:{{ c.score }}%"></i></div>
+<span class="muted">Skills {{ c.skill_pct }}% · Text similarity {{ c.text_pct }}% · Experience {{ c.exp_pct }}%</span><br>
+Matched: {% for s in c.matched %}<span class="chip ok">{{ s }}</span>{% else %}<span class="muted">none</span>{% endfor %}<br>
+Missing: {% for s in c.missing %}<span class="chip bad">{{ s }}</span>{% else %}<span class="muted">none</span>{% endfor %}
+</div><div class="score">{{ c.score }}%</div></div>{% endfor %}{% endif %}{% endblock %}

@@ -1,0 +1,16 @@
+id,title,company,location,min_exp,skills,description
+1,Data Scientist,Insight Labs,Hyderabad,2,Python;Machine Learning;SQL;Pandas;Scikit-learn;Statistics,Build predictive models and analyse large datasets to support business decisions.
+2,Data Analyst,BrightRetail,Visakhapatnam,0,SQL;Excel;Power BI;Python;Tableau,Create dashboards and reports and analyse sales data using SQL and Python.
+3,Full Stack Developer,PixelWorks,Bengaluru,2,JavaScript;React;Node.js;MongoDB;HTML;CSS;Git,Develop web applications with React front ends and Node.js REST API back ends.
+4,Frontend Developer,Webify,Chennai,1,HTML;CSS;JavaScript;React;Git;Figma,Build responsive user interfaces and work with designers on web pages.
+5,Backend Java Developer,FinServe,Chennai,3,Java;Spring;SQL;REST API;Docker;Git,Design secure REST services and microservices for banking applications.
+6,Machine Learning Engineer,NeuralNest,Remote,3,Python;PyTorch;TensorFlow;Deep Learning;Docker;AWS,Train and deploy deep learning models into production systems.
+7,NLP Engineer,LangTech,Hyderabad,2,Python;NLP;Machine Learning;PyTorch;Scikit-learn,Develop text classification and information extraction systems using NLP.
+8,Computer Vision Engineer,VisionAI,Pune,2,Python;OpenCV;Deep Learning;TensorFlow;NumPy,Build image and video recognition systems such as gesture and object detection.
+9,Python Developer,CodeCraft,Vijayawada,1,Python;Flask;Django;SQL;REST API;Git,Develop and maintain backend services and APIs using Python frameworks.
+10,DevOps Engineer,CloudNine,Bengaluru,3,Docker;Kubernetes;AWS;Linux;Git,Automate deployments and manage cloud infrastructure and CI/CD pipelines.
+11,Software Test Engineer,QualityFirst,Hyderabad,0,Testing;Selenium;SQL;Agile;Jira,Write test cases and automate web application testing.
+12,Android Developer,AppSphere,Pune,1,Android;Kotlin;Java;Git;REST API,Create mobile applications for Android with clean architecture.
+13,UI/UX Designer,DesignHub,Remote,1,Figma;UI/UX;HTML;CSS,Design user flows and prototypes for web and mobile products.
+14,Cloud Engineer,SkyOps,Chennai,2,AWS;Azure;Linux;Docker;Networking,Manage cloud resources and secure network infrastructure.
+15,Junior Data Engineer,PipelineWorks,Visakhapatnam,0,Python;SQL;Pandas;Git;Linux,Build data pipelines and clean data for analytics teams.

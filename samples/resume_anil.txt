@@ -1,0 +1,6 @@
+Anil Reddy
+anil.reddy@example.com | 9000011111
+M.Tech Computer Science
+2 years of experience in machine learning and NLP.
+Skills: Python, NLP, PyTorch, TensorFlow, scikit-learn, deep learning, Docker, AWS
+Projects: Text classification system, sentiment analysis using deep learning.

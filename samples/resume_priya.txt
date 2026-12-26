@@ -1,0 +1,6 @@
+Priya Sharma
+priya.sharma@example.com | 9876543210
+B.Tech Computer Science and Engineering
+Experience: 1 year internship as data analyst
+Skills: Python, SQL, pandas, scikit-learn, ML, Power BI, Excel, Git
+Projects: Sales forecasting model, customer churn prediction using machine learning and statistics.

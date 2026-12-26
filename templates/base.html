@@ -1,0 +1,4 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}TalentMatch AI{% endblock %}</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body><nav><b>TalentMatch AI</b><a href="{{ url_for('candidate') }}">Candidate: find jobs</a><a href="{{ url_for('recruiter') }}">Recruiter: screen resumes</a></nav>
+<div class="wrap">{% block content %}{% endblock %}</div></body></html>

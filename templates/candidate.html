@@ -1,0 +1,19 @@
+{% extends "base.html" %}{% block content %}
+<div class="card"><h1>Resume Analyzer &amp; Job Recommendations</h1>
+{% if error %}<div class="error">{{ error }}</div>{% endif %}
+<form method="post" enctype="multipart/form-data"><label>Upload your resume (PDF, DOCX or TXT)</label>
+<input type="file" name="resume" accept=".pdf,.docx,.txt" required><button type="submit">Analyze &amp; recommend</button></form></div>
+{% if resume %}
+<div class="card"><h2>Resume analysis</h2>
+<p><b>{{ resume.name }}</b> <span class="muted">{{ resume.email }} {{ resume.phone }}</span></p>
+<p>Experience: <b>{{ resume.experience }} yrs</b> &nbsp; Education: <b>{{ resume.education|join(', ') or 'not detected' }}</b></p>
+<p>Detected skills:<br>{% for s in resume.skills %}<span class="chip ok">{{ s }}</span>{% else %}<span class="muted">none detected</span>{% endfor %}</p></div>
+<h2>Top job matches</h2>
+{% for j in jobs %}<div class="card row"><div class="rank">#{{ loop.index }}</div><div style="flex:1">
+<b>{{ j.title }}</b> <span class="muted">· {{ j.company }} · {{ j.location }} · {{ j.min_exp|int }}+ yrs</span>
+<div class="bar"><i style="width:{{ j.score }}%"></i></div>
+<span class="muted">Skills {{ j.skill_pct }}% · Text similarity {{ j.text_pct }}% · Experience {{ j.exp_pct }}%</span><br>
+You have: {% for s in j.matched %}<span class="chip ok">{{ s }}</span>{% else %}<span class="muted">none</span>{% endfor %}<br>
+Skill gap (learn): {% for s in j.missing %}<span class="chip bad">{{ s }}</span>{% else %}<span class="muted">nothing missing</span>{% endfor %}
+</div><div class="score">{{ j.score }}%</div></div>{% endfor %}
+{% endif %}{% endblock %}

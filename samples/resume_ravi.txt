@@ -1,0 +1,6 @@
+Ravi Kumar
+ravi.kumar@example.com | 9123456780
+B.E Information Technology
+3 years of experience as a web developer.
+Skills: JavaScript, React, Node.js, MongoDB, HTML, CSS, Git, Docker, REST API
+Projects: E-commerce website with React front end and Node REST API.
